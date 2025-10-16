@@ -1,0 +1,67 @@
+/* ملف المقاسات - responsive.css */
+
+/* الأساسيات لجميع الشاشات */
+body, html {
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* الهواتف الصغيرة */
+@media (max-width: 600px) {
+  .container {
+    padding: 0 0.5rem;
+    max-width: 98vw;
+  }
+  header {
+    padding: 1rem 0 0.5rem 0;
+  }
+  .profile-img {
+    width: 70px;
+    height: 70px;
+  }
+  h1, h2 {
+    font-size: 1.2rem;
+  }
+  nav ul {
+    gap: 0.3rem;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+  }
+  .glass {
+    margin-bottom: 1rem;
+    padding: 1rem 0.5rem;
+  }
+  .services-list, .certificates-list, .projects {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  form {
+    padding: 1rem;
+    max-width: 98vw;
+  }
+  .project-img {
+    max-width: 100px;
+  }
+}
+
+/* التابلت والشاشات المتوسطة */
+@media (max-width: 900px) {
+  .container {
+    max-width: 98vw;
+  }
+  nav ul {
+    gap: 0.7rem;
+    flex-wrap: wrap;
+  }
+  .services-list, .certificates-list, .projects {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* الشاشات الكبيرة */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1200px;
+  }
+}

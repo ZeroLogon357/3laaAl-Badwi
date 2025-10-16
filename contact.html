@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>تواصل | Alaa Mahmoud Al-Badwi</title>
+	<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+	<nav class="glass reveal">
+		<div class="container">
+			<ul>
+				<li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> الرئيسية</a></li>
+				<li><a href="services.html" class="nav-link"><i class="fas fa-cogs"></i> الخدمات</a></li>
+				<li><a href="certificates.html" class="nav-link"><i class="fas fa-certificate"></i> الشهادات</a></li>
+				<li><a href="projects.html" class="nav-link"><i class="fas fa-project-diagram"></i> الأعمال</a></li>
+				<li><a href="contact.html" class="nav-link active"><i class="fas fa-envelope"></i> تواصل</a></li>
+			</ul>
+		</div>
+	</nav>
+
+	<header class="glass reveal">
+		<div class="container">
+			<h1 class="cyber-glitch">تواصل معي</h1>
+			<div class="social-bar">
+				<span class="social-icon" data-url="mailto:your@email.com"><i class="fas fa-envelope"></i></span>
+				<span class="social-icon" data-url="https://wa.me/+201552362844"><i class="fab fa-whatsapp"></i></span>
+				<span class="social-icon" data-url="https://linkedin.com"><i class="fab fa-linkedin-in"></i></span>
+				<span class="social-icon" data-url="https://github.com"><i class="fab fa-github"></i></span>
+			</div>
+		</div>
+	</header>
+
+	<section class="glass reveal">
+		<div class="container">
+			<h2>نموذج التواصل</h2>
+			<form id="contact-form">
+				<input type="text" placeholder="الاسم" required>
+				<input type="email" placeholder="البريد الإلكتروني" required>
+				<textarea placeholder="رسالتك" required></textarea>
+				<button type="submit">إرسال</button>
+			</form>
+		</div>
+	</section>
+
+	<footer class="glass reveal">
+		<div class="container">
+			<p>© Alaa Mahmoud Al-Badwi 2025 - جميع الحقوق محفوظة</p>
+		</div>
+	</footer>
+
+		<script src="main.js"></script>
+		<script src="lang.js"></script>
+		<script>
+			document.addEventListener('DOMContentLoaded', function() {
+				const langToggle = document.getElementById('langToggle');
+				if (langToggle) {
+					langToggle.onclick = function() {
+						const currentLang = document.documentElement.lang;
+						setLanguage(currentLang === 'ar' ? 'en' : 'ar');
+					};
+				}
+				setLanguage(document.documentElement.lang || 'ar');
+			});
+		</script>
+</body>
+</html>
